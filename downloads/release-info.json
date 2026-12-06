@@ -1,0 +1,18 @@
+﻿{
+    "version":  "1.0.0",
+    "windowsUrl":  "downloads/LensBridgeStudio-Setup-x64.exe",
+    "windowsLabel":  "Download for Windows 11 (12 MB)",
+    "windowsMeta":  "Windows 11 (64-bit) · v1.0.0 · Simple installer · Android 10+ on Google Play",
+    "zip":  {
+                "url":  "downloads/LensBridgeStudio-Windows-x64.zip",
+                "sizeMb":  14.4,
+                "sha256":  "fa4793bceba7870de1a65fb42b9671f6e67a99cbef731d1d9593aacce69afc52"
+            },
+    "installer":  {
+                      "url":  "downloads/LensBridgeStudio-Setup-x64.exe",
+                      "sha256":  "21a372288c981dc5b2197d964c3ca2d4fe0784f594a75cdac8f6d0d2aa96bc87",
+                      "sizeMb":  12
+                  },
+    "androidUrl":  "https://play.google.com/store/apps/details?id=com.yukpay.lensbridge",
+    "updatedUtc":  "2026-12-05T08:37:09Z"
+}
